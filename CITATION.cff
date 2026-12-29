@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Interpretable decoding of cell fate from a snapshot of combinatorial signaling"
+type: software
+license: GPL-3.0-only
+repository-code: "https://github.com/idse/signaldecoding"
+authors:
+  - family-names: Fijabi
+    given-names: Abdul-Bassit
+    affiliation: "Department of Cell and Developmental Biology, University of Michigan Medical School"
+  - family-names: Teague
+    given-names: Seth
+    affiliation: "Department of Cell and Developmental Biology, University of Michigan Medical School"
+  - family-names: Freeburne
+    given-names: Emily
+    affiliation: "Department of Cell and Developmental Biology, University of Michigan Medical School"
+  - family-names: Khan
+    given-names: Hina Aftab
+    affiliation: "Department of Cell and Developmental Biology, University of Michigan Medical School"
+  - family-names: Johnson
+    given-names: Craig
+    affiliation: "Department of Cell and Developmental Biology, University of Michigan Medical School"
+  - family-names: Brückner
+    given-names: David B.
+    affiliation: "Biozentrum and Department of Physics, University of Basel"
+  - family-names: Heemskerk
+    given-names: Idse
+    affiliation: "Department of Cell and Developmental Biology and Department of Physics, University of Michigan"
+preferred-citation:
+  type: article
+  title: "Interpretable decoding of cell fate from a snapshot of combinatorial signaling"
+  journal: "Cell Systems"
+  authors:
+    - family-names: Fijabi
+      given-names: Abdul-Bassit
+    - family-names: Teague
+      given-names: Seth
+    - family-names: Freeburne
+      given-names: Emily
+    - family-names: Khan
+      given-names: Hina Aftab
+    - family-names: Johnson
+      given-names: Craig
+    - family-names: Brückner
+      given-names: David B.
+    - family-names: Heemskerk
+      given-names: Idse
