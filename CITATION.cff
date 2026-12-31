@@ -4,6 +4,7 @@ title: "Code for: Interpretable decoding of cell fate from a snapshot of combina
 type: software
 license: GPL-3.0-only
 repository-code: "https://github.com/idse/signaldecoding"
+doi: 10.5281/zenodo.25832431
 authors:
   - family-names: Fijabi
     given-names: Abdul-Bassit
