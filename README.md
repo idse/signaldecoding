@@ -16,7 +16,7 @@ Sig2Fate is a variational information bottleneck (VIB) encoder-decoder that maps
 
 ## Data
 
-The data are deposited at Zenodo: https://doi.org/10.5281/zenodo.25795248. The record contains the processed single-cell data (per-cell signaling and marker intensities, positions and fate assignments) and the maximum intensity projections (MIPs) used for the microscopy panels. Zenodo stores files without folders, so put them back as follows. Make one data root folder that will contain the experiment folders listed below; `fig5n.ipynb` uses it as `dataDir`, and the other notebooks use its `230121_data_BMPdoses` subfolder (see Setup):
+The data are deposited at Zenodo: https://doi.org/10.5281/zenodo.25872401. The record contains the processed single-cell data (per-cell signaling and marker intensities, positions and fate assignments) and the maximum intensity projections (MIPs) used for the microscopy panels. Zenodo stores files without folders, so put them back as follows. Make one data root folder that will contain the experiment folders listed below; `fig5n.ipynb` uses it as `dataDir`, and the other notebooks use its `230121_data_BMPdoses` subfolder (see Setup):
 
 | File in the record | Place in the data root |
 |---|---|
@@ -27,6 +27,8 @@ The data are deposited at Zenodo: https://doi.org/10.5281/zenodo.25795248. The r
 | `MIP_230121_data_BMPdoses.zip`, `MIP_250909_Perturbation6i_LATSi.zip`, `MIP_250930_Perturbation6i_MEKi_WntSeci.zip` | unzip in the data root; the paths inside the zips start with the experiment folder name |
 
 `MANIFEST.csv` in the record lists every file with its checksum. The MIPs are the 100 images that the notebooks read, not all the raw data. The raw images and the quantification were made with the MATLAB image-processing pipeline described in the Methods of the paper (MATLAB R2023b); the code in this repository starts from the quantified data.
+
+Each of the four single-cell CSV files has a last column `fate` with the measured cell fate, as used in the figures: `AMLC`, `PGCLC`, `PSLC`, `ecto`, `meso`, `pluri`, `unassigned` (the markers match none of these fates) or `excluded` (removed from the analysis: negative or missing intensities, intensities above 10^4, and for Z2 the cells flagged as junk). Fates are computed with `return_fates` in `2D_gastruloids_v5/IIF_analysis.py` and the automatic (posterior) thresholds of Fig. S2d, fitted on the Exp20 control condition (`FigS2/marker_threshold_parameters.csv`). The same Exp20 thresholds are used for all four experiments: Exp28, X7 and Z2 are first aligned to the intensity scale of Exp20 (affine alignment, Methods). X7 and Z2 measured only seven fate markers, and only these enter their fates.
 
 ## Precomputed files
 
