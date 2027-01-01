@@ -1,6 +1,6 @@
 # signaldecoding
 
-Code for the Sig2Fate framework and the figures of the manuscript "Interpretable decoding of cell fate from a snapshot of combinatorial signaling" (Cell Systems). The code is archived at Zenodo: https://doi.org/10.5281/zenodo.25832431 (all versions).
+Code for the Sig2Fate framework and the figures of the manuscript "Interpretable decoding of cell fate from a snapshot of combinatorial signaling" (Cell Systems). The code is archived at Zenodo: https://doi.org/10.5281/zenodo.25832431 (all versions). The version that accompanies the paper is v1.0.1: https://doi.org/10.5281/zenodo.25871139. It supersedes v1.0.0 (https://doi.org/10.5281/zenodo.25832432), in which some analyses still used manual instead of posterior marker thresholds (see the release notes).
 
 Sig2Fate is a variational information bottleneck (VIB) encoder-decoder that maps the combinatorial signaling state of a cell to its fate marker expression through a low-dimensional latent space. The Python code in this repository trains the models, analyzes their predictions and produces the figure panels of the paper.
 
